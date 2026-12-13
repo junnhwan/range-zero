@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "app_id": "com.junnhwan.rangezero",
-  "version": "0.8.0",
-  "version_code": 14,
-  "release_url": "https://github.com/junnhwan/range-zero/releases/tag/v0.8.0",
-  "download_url": "https://github.com/junnhwan/range-zero/releases/download/v0.8.0/RangeZero-0.8.0-android.apk",
-  "size_bytes": 365206048,
-  "sha256": "43fe1767cecabd8b2f4bfef2d170d86d532a16fd6536267b14ee554464b78d57",
-  "notes": "新增雨燕、逆风、破潮、磐石、夜枭、守望、游隼、彗星 8 款独立枪型。仓库点「本期新枪」即可试装，点「持枪预览」可半速看检视和换弹。军械接力默认连闯 8 关，也能切回经典路线。\n\n18 款装备新增白鲸尾鳍、朱雀金羽、夜航转子和金缮山脊四套立体造型。新增潮汐港、据点争夺、滑铲与下蹲，改进检视、移动、连发和分段装填。旧版直接覆盖安装即可保留配装。"
+  "version": "0.9.0",
+  "version_code": 15,
+  "release_url": "https://github.com/junnhwan/range-zero/releases/tag/v0.9.0",
+  "download_url": "https://github.com/junnhwan/range-zero/releases/download/v0.9.0/RangeZero-0.9.0-android.apk",
+  "size_bytes": 383553442,
+  "sha256": "3fe9e167af14309dafd0d5743da35422a42afa906b8abdecc747e3bd0acc4cce",
+  "notes": "这次更新了 48 款枪械的轮廓、倒角或曲面。进「仓库 / 装备」选择 M4A1，换上朱雀流火或潮汐白鲸，点「全屏鉴赏」可旋转、双指放大和平移，切换暖光、冷光和掠光。四套立体外观重做了曲面和金属镶边。\n\n更新手套及手指轮廓，改善雨燕等八款装备的持物动作，点「持枪预览」可半速观看。人物增加曲面护目镜、分层背心和腿部护具。支持直接覆盖安装。"
 }

@@ -2,11 +2,25 @@
 
 一款可以完全离线玩的 Android 第一人称射击游戏。两张地图，四种玩法，单人挑战人机与靶场练习随时可开。
 
-**[下载 0.8.0 APK · 348.3 MiB](https://github.com/junnhwan/range-zero/releases/download/v0.8.0/RangeZero-0.8.0-android.apk)**　[镜像备用](https://gh-proxy.org/https://github.com/junnhwan/range-zero/releases/download/v0.8.0/RangeZero-0.8.0-android.apk)　[版本说明与校验文件](https://github.com/junnhwan/range-zero/releases/tag/v0.8.0)
+**[下载 0.9.0 APK · 365.8 MiB](https://github.com/junnhwan/range-zero/releases/download/v0.9.0/RangeZero-0.9.0-android.apk)**　[镜像备用](https://gh-proxy.org/https://github.com/junnhwan/range-zero/releases/download/v0.9.0/RangeZero-0.9.0-android.apk)　[版本说明与校验文件](https://github.com/junnhwan/range-zero/releases/tag/v0.9.0)
 
 Android 7.0 起，需支持 OpenGL ES 3.0。旧版直接覆盖安装，保留已有配装及外观。新装默认使用潮汐白鲸，老玩家可在「仓库 / 装备」选 M4A1，再点底部的「潮汐白鲸」。
 
+![仓库里的朱雀流火](images/studio.png)
+
+## 0.9.0 新增全屏鉴赏
+
+进「仓库 / 装备」选 M4A1，在下方切换外观。点「全屏鉴赏」可以单指旋转，双指缩放和平移，双击复位。左下可切换暖光、冷光和掠光。点「持枪预览」可以在地图里观看检视，设置半速看手指动作。
+
+![全屏放大看夜航号](images/night.png)
+
+这次更新 48 款模型的曲面或边缘，给 18 款适配的装备重做四套立体外观，保留已有的外观编号。白鲸的双鳍增加内侧纹路和珍珠，朱雀金羽有弧面和羽脊，夜航号改成弯曲叶片，金缮群山挂上立体垂环。
+
 ![潮汐港内展开白鲸尾鳍](images/inspect.png)
+
+人物换上新的护目镜、背心、护膝和腿包。手套沿用原有动画骨架，细化手指曲面，优化八款装备的手指贴合。
+
+![潮汐港大厅角色](images/home.png)
 
 ## 一局试完 8 款新枪
 
@@ -35,7 +49,7 @@ Android 7.0 起，需支持 OpenGL ES 3.0。旧版直接覆盖安装，保留已
 
 ![守望及其原装木纹外观](images/warden.png)
 
-18 款适配装备在经典涂装之外新增四套立体造型。检视时可以看到白鲸的双鳍、朱雀的分层金羽、夜航号的转子和金缮群山的吊坠。造型不改变游戏数值。其余装备保留各自的原装外观和经典涂装。
+造型不改变游戏数值。其余装备保留各自的原装外观和经典涂装。
 
 ![朱雀流火的分层金羽](images/armory.png)
 
@@ -47,8 +61,8 @@ Android 7.0 起，需支持 OpenGL ES 3.0。旧版直接覆盖安装，保留已
 
 ## 安装与更新
 
-上述画面均来自 0.8.0 Android 模拟器。默认帧率上限 30，设置中可选 60。部分旧装备轮廓较简化，手部接触和特殊装填还有可改进之处。真实手机持续帧率、触控与发热未测。
+上述画面均来自 0.9.0 Android 模拟器。默认帧率上限 30，设置中可选 60。模拟器首次切换模型和首次显示特效时观察到明显卡顿，着色器缓存有时需要重新编译。部分装备仍共享动作，快速换弹可能有局部穿插。真实手机持续帧率、触控与发热未测。
 
-游戏仅在主动打开「设置 → 检查更新」后查新，提供三条固定加速线路和 GitHub 官方入口，通过系统浏览器下载。APK 共 365,206,048 字节。SHA-256 为 `43fe1767cecabd8b2f4bfef2d170d86d532a16fd6536267b14ee554464b78d57`。
+游戏仅在主动打开「设置 → 检查更新」后查新，提供三条固定加速线路和 GitHub 官方入口，通过系统浏览器下载。APK 共 383,553,442 字节。SHA-256 为 `3fe9e167af14309dafd0d5743da35422a42afa906b8abdecc747e3bd0acc4cce`。
 
 模型、动画、贴图、声音、字体和引擎署名见游戏内「关于与许可」和 `THIRD_PARTY_NOTICES.txt`。本仓库仅分发安装包与资料。
