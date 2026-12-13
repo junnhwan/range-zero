@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "app_id": "com.junnhwan.rangezero",
-  "version": "0.9.0",
-  "version_code": 15,
-  "release_url": "https://github.com/junnhwan/range-zero/releases/tag/v0.9.0",
-  "download_url": "https://github.com/junnhwan/range-zero/releases/download/v0.9.0/RangeZero-0.9.0-android.apk",
-  "size_bytes": 383553442,
-  "sha256": "3fe9e167af14309dafd0d5743da35422a42afa906b8abdecc747e3bd0acc4cce",
-  "notes": "这次更新了 48 款枪械的轮廓、倒角或曲面。进「仓库 / 装备」选择 M4A1，换上朱雀流火或潮汐白鲸，点「全屏鉴赏」可旋转、双指放大和平移，切换暖光、冷光和掠光。四套立体外观重做了曲面和金属镶边。\n\n更新手套及手指轮廓，改善雨燕等八款装备的持物动作，点「持枪预览」可半速观看。人物增加曲面护目镜、分层背心和腿部护具。支持直接覆盖安装。"
+  "version": "0.10.0",
+  "version_code": 16,
+  "release_url": "https://github.com/junnhwan/range-zero/releases/tag/v0.10.0",
+  "download_url": "https://github.com/junnhwan/range-zero/releases/download/v0.10.0/RangeZero-0.10.0-android.apk",
+  "size_bytes": 383628315,
+  "sha256": "52ce4e9556eef8ced1a2bb597ae09849c7d133417b59a8c58b6c88522ba97750",
+  "notes": "在「操作与设置 → 自定义按键」选双指、三指或四指。拖动按键和装备栏，单独调节大小、透明度。左侧开火可以配合右手拖动视角，快切回到上件装备。\n\n进「仓库 / 装备」选近战或投掷，16 件都能全屏鉴赏和半速预览。试试双持短刃的交替动作、蝴蝶刀的翻转，以及破片、烟雾、闪光的新效果。支持覆盖安装，保留配装和外观。"
 }

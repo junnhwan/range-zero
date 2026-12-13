@@ -1,1 +1,1 @@
-3fe9e167af14309dafd0d5743da35422a42afa906b8abdecc747e3bd0acc4cce  RangeZero-0.9.0-android.apk
+52ce4e9556eef8ced1a2bb597ae09849c7d133417b59a8c58b6c88522ba97750  RangeZero-0.10.0-android.apk
