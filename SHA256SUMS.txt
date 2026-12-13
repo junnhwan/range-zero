@@ -1,1 +1,1 @@
-9008fe1d4077dfd836f462d324240733bc26eabdb3dec1cf60ffc69dbe95e62c  RangeZero-0.7.0-android.apk
+43fe1767cecabd8b2f4bfef2d170d86d532a16fd6536267b14ee554464b78d57  RangeZero-0.8.0-android.apk

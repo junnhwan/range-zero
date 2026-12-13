@@ -1,4 +1,5 @@
-latest.json text eol=lf
-SHA256SUMS.txt text eol=lf
+# Keep release assets byte-for-byte identical to the files uploaded to GitHub.
+latest.json -text whitespace=cr-at-eol
+SHA256SUMS.txt -text whitespace=cr-at-eol
 # Preserve third-party license text verbatim, including its original spacing.
-THIRD_PARTY_NOTICES.txt text eol=lf -whitespace
+THIRD_PARTY_NOTICES.txt -text -whitespace
